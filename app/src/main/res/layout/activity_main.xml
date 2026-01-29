@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F8E6D8"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:src="@drawable/logo"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lê Thị Yến Nhi"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_nhi"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student"
+        android:textSize="14sp"
+        android:textColor="@color/icon_nhi"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📞0977205998"
+        android:textSize="14sp"
+        android:textColor="@color/text_nhi"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✉ nhilty.24it@vku.udn.vn"
+        android:textSize="14sp"
+        android:textColor="@color/text_nhi"
+        android:layout_marginBottom="8dp"/>
+
+</LinearLayout>
